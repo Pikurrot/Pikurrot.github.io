@@ -1,110 +1,314 @@
 {
   "projects": [
-	{
-		"title": "Whisper-GUI",
-		"media": "assets/whispergui.png",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true } ],
-		"venue": { "text": "Voice transcription software", "muted": true },
-		"desc": "Transcribe audio and video files locally using state-of-the-art Whisper models. This tool allows any user to use AI for transcription, while still allowing full control over the model and data.",
-		"links": [
-		{ "type": "page", "text": "Page (soon!)", "url": "#" },
-		{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/whisper-gui" }
-		]
-	},
-	{
-		"title": "Enhancing Document VQA Models via Retrieval-Augmented Generation",
-		"media": "assets/text_rag.png",
-		"authors": [
-			{ "name": "Eric López", "url": "#", "me": true },
-			{ "name": "Artemis Llabrés", "url": "https://scholar.google.com/citations?user=0VToXYcAAAAJ&hl=ca&oi=ao" },
-			{ "name": "Ernest Valveny", "url": "https://scholar.google.com/citations?user=ChmX8ogAAAAJ&hl=ca&oi=ao" }
-		],
-		"venue": { "text": "ICDAR 2025 — Workshop on Machine Learning", "url": "#", "muted": false },
-		"desc": "A RAG based pipeline for textual / visual document question answering models, which highly improves performance, efficiency and explainability.",
-		"links": [
-			{ "type": "page", "text": "Page", "url": "https://pikurrot.github.io/RAG-DocVQA/" },
-			{ "type": "arxiv", "text": "arXiv", "url": "https://arxiv.org/abs/2508.18984" },
-			{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/RAG-DocVQA" }
-		]
-	},
-	{
-		"title": "Beyond Direct Answers: An Agentic Socratic AI Tutor for Education",
-		"media": "https://player.vimeo.com/video/1207135848?autoplay=1&loop=1&muted=1&background=1",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true } ],
-		"venue": { "text": "Thesis project for my Bachelor's degree", "muted": true },
-		"desc": "An agentic Socratic AI tutor, which can specialize in a specific subject curriculum, using RAG, and has the personality of a real private tutor, that maintains a socratic conversation with the student, guiding them to the answer instead of giving it directly. An interface was designed to demo a real student to interact with the tutor to prepare for a real exam.",
-		"links": [
-		{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/Agent-Tutor" }
-		]
-	},
-	{
-		"title": "Autonomous Navigation using Computer Vision",
-		"media": "https://player.vimeo.com/video/1207135868?autoplay=1&loop=1&muted=1&background=1",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true },
-		{ "name": "Amritpal Singh", "url": "https://www.linkedin.com/in/amritpal-singh-5499b41a1/" },
-		{ "name": "Miguel Arpa", "url": "https://www.linkedin.com/in/miguel-arpa-robig-55a530155/" }],
-		"venue": { "text": "Bachelor's Autonomous Navigation project", "muted": true },
-		"desc": "A navigation system using real-time computer vision to navigate the autonomous vehicle through a predefined circuit. We trained a deep learning model to learn to drive, avoid obstacles and navigate in different light conditions.",
-		"links": []
-	},
-	{
-		"title": "Optimized 3D Reconstruction and Object Detection with Gaussian Splatting",
-		"media": "assets/gaussian-pipeline.png",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true },
-		{ "name": "Álvaro Sáenz-Torre", "url": "https://www.linkedin.com/in/%C3%A1lvaro-s%C3%A1enz-torre-de-torre-7a10b13a4/" },
-		{ "name": "Luis Domene", "url": "https://www.linkedin.com/in/luis-domene-garcia/?locale=en" }],
-		"venue": { "text": "Bachelor's 3D Vision project", "muted": true },
-		"desc": "A 3D reconstruction and object detection pipeline where, instead of standard Gaussian Splatting, we use a custom Gaussian Network, this way optimizing the pipeline to run on a mobile device in real-time.",
-		"links": [
-		{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/3D-Vision-Project" }
-		]
-	},
-	{
-		"title": "Solving the Atari's Donkey Kong with Reinforcement Learning",
-		"media": "https://player.vimeo.com/video/1207135973?autoplay=1&loop=1&muted=1&background=1",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true },
-		{ "name": "Amelia Gómez", "url": "https://www.linkedin.com/in/amelia-g%C3%B3mez-grabowska-4a0a69273/" },
-		{ "name": "Álvaro Sáenz-Torre", "url": "https://www.linkedin.com/in/%C3%A1lvaro-s%C3%A1enz-torre-de-torre-7a10b13a4/" } ],
-		"venue": { "text": "Bachelor's Reinforcement Learning project", "muted": true },
-		"desc": "A reinforcement learning approach to solve the Atari 2600's Donkey Kong game, using the PPO algorithm to learn the optimal policy.",
-		"links": [
-		{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/RL-Project" }
-		]
-	},
-	{
-		"title": "Combining Self-Supervised Learning Pretraining with Continual Learning for Image Captioning",
-		"media": "assets/image-captioning.png",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true },
-		{ "name": "Amritpal Singh", "url": "https://www.linkedin.com/in/amritpal-singh-5499b41a1/" },
-		{ "name": "Óscar Arrocha", "url": "https://www.linkedin.com/in/oscar-arrocha-ia/" } ],
-		"venue": { "text": "Bachelor's Advanced Machine Learning project", "muted": true },
-		"desc": "A self-supervised learning pretraining approach for image captioning, which combines self-supervised learning with continual learning to improve the performance of the model and be able to adapt to new image domains without forgetting the previous ones.",
-		"links": [
-		{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/AML-Project" }
-		]
-	},
-	{
-		"title": "Business Classification Model",
-		"media": "assets/dl-uab-project.png",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true },
-		{ "name": "Amritpal Singh", "url": "https://www.linkedin.com/in/amritpal-singh-5499b41a1/" },
-		{ "name": "Óscar Arrocha", "url": "https://www.linkedin.com/in/oscar-arrocha-ia/" } ],
-		"venue": { "text": "Bachelor's Deep Learning project", "muted": true },
-		"desc": "A image classification model based on a Multimodal Deep Learning approach, which classifies businesses solely based on an image.",
-		"links": [
-		{ "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/business-classification" }
-		]
-	},
-	{
-		"title": "Ghost Hunting",
-		"media": "assets/ghost-hunting.webp",
-		"authors": [ { "name": "Eric López", "url": "#", "me": true }],
-		"venue": { "text": "Indie Video Game", "muted": true },
-		"desc": "An adventure game where the player must pick a weapon and navigate through a world full of all kinds of ghosts, passing multiple levels to win.",
-		"links": [
-		{ "type": "", "text": "GameJolt", "url": "https://gamejolt.com/games/ghosthunting/532570" }
-		]
-	}
+    {
+      "title": "Whisper-GUI",
+      "media": "assets/whispergui.png",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        }
+      ],
+      "venue": {
+        "text": "Voice transcription software",
+        "muted": true
+      },
+      "desc": "Transcribe audio and video files locally using state-of-the-art Whisper models. This tool allows any user to use AI for transcription, while still allowing full control over the model and data. Available as ready-to-run builds for Windows and Linux.",
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/whisper-gui"
+        }
+      ],
+      "stats": [
+        "★ 466 stars",
+        "44 forks",
+        "23k+ downloads"
+      ]
+    },
+    {
+      "title": "Enhancing Document VQA Models via Retrieval-Augmented Generation",
+      "media": "assets/text_rag.png",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Artemis Llabrés",
+          "url": "https://scholar.google.com/citations?user=0VToXYcAAAAJ&hl=ca&oi=ao"
+        },
+        {
+          "name": "Ernest Valveny",
+          "url": "https://scholar.google.com/citations?user=ChmX8ogAAAAJ&hl=ca&oi=ao"
+        }
+      ],
+      "venue": {
+        "text": "ICDAR 2025 — Workshop on Machine Learning",
+        "url": "#",
+        "muted": false
+      },
+      "desc": "A RAG based pipeline for textual / visual document question answering models, which highly improves performance, efficiency and explainability.",
+      "links": [
+        {
+          "type": "page",
+          "text": "Page",
+          "url": "https://pikurrot.github.io/RAG-DocVQA/"
+        },
+        {
+          "type": "arxiv",
+          "text": "arXiv",
+          "url": "https://arxiv.org/abs/2508.18984"
+        },
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/RAG-DocVQA"
+        }
+      ]
+    },
+    {
+      "title": "AdaNav: Query-Adaptive Multi-granularity Navigation for Long Document Understanding",
+      "media": "assets/adanav.svg",
+      "authors": [
+        {
+          "name": "Y. Xu",
+          "url": "#"
+        },
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Artemis Llabrés",
+          "url": "https://scholar.google.com/citations?user=0VToXYcAAAAJ&hl=ca&oi=ao"
+        },
+        {
+          "name": "M. Hormazábal",
+          "url": "#"
+        },
+        {
+          "name": "Ernest Valveny",
+          "url": "https://scholar.google.com/citations?user=ChmX8ogAAAAJ&hl=ca&oi=ao"
+        },
+        {
+          "name": "D. Karatzas",
+          "url": "#"
+        }
+      ],
+      "venue": {
+        "text": "ICDAR 2026",
+        "url": "https://arxiv.org/abs/2611.41129",
+        "muted": false
+      },
+      "desc": "An agentic framework for question answering over long documents, which adapts how it navigates the document (from pages to sections to passages) to each query. Developed with the Agentic AI team at the Computer Vision Center.",
+      "links": [
+        {
+          "type": "arxiv",
+          "text": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41129"
+        }
+      ]
+    },
+    {
+      "title": "Beyond Direct Answers: An Agentic Socratic AI Tutor for Education",
+      "media": "https://player.vimeo.com/video/1207135848?autoplay=1&loop=1&muted=1&background=1",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        }
+      ],
+      "venue": {
+        "text": "Thesis project for my Bachelor's degree",
+        "muted": true
+      },
+      "desc": "An agentic Socratic AI tutor, which can specialize in a specific subject curriculum, using RAG, and has the personality of a real private tutor, that maintains a socratic conversation with the student, guiding them to the answer instead of giving it directly. An interface was designed to demo a real student to interact with the tutor to prepare for a real exam.",
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/Agent-Tutor"
+        }
+      ]
+    },
+    {
+      "title": "Autonomous Navigation using Computer Vision",
+      "media": "https://player.vimeo.com/video/1207135868?autoplay=1&loop=1&muted=1&background=1",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Amritpal Singh",
+          "url": "https://www.linkedin.com/in/amritpal-singh-5499b41a1/"
+        },
+        {
+          "name": "Miguel Arpa",
+          "url": "https://www.linkedin.com/in/miguel-arpa-robig-55a530155/"
+        }
+      ],
+      "venue": {
+        "text": "Bachelor's Autonomous Navigation project",
+        "muted": true
+      },
+      "desc": "A navigation system using real-time computer vision to navigate the autonomous vehicle through a predefined circuit. We trained a deep learning model to learn to drive, avoid obstacles and navigate in different light conditions.",
+      "links": []
+    },
+    {
+      "title": "Optimized 3D Reconstruction and Object Detection with Gaussian Splatting",
+      "media": "assets/gaussian-pipeline.png",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Álvaro Sáenz-Torre",
+          "url": "https://www.linkedin.com/in/%C3%A1lvaro-s%C3%A1enz-torre-de-torre-7a10b13a4/"
+        },
+        {
+          "name": "Luis Domene",
+          "url": "https://www.linkedin.com/in/luis-domene-garcia/?locale=en"
+        }
+      ],
+      "venue": {
+        "text": "Bachelor's 3D Vision project",
+        "muted": true
+      },
+      "desc": "A 3D reconstruction and object detection pipeline where, instead of standard Gaussian Splatting, we use a custom Gaussian Network, this way optimizing the pipeline to run on a mobile device in real-time.",
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/3D-Vision-Project"
+        }
+      ]
+    },
+    {
+      "title": "Solving the Atari's Donkey Kong with Reinforcement Learning",
+      "media": "https://player.vimeo.com/video/1207135973?autoplay=1&loop=1&muted=1&background=1",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Amelia Gómez",
+          "url": "https://www.linkedin.com/in/amelia-g%C3%B3mez-grabowska-4a0a69273/"
+        },
+        {
+          "name": "Álvaro Sáenz-Torre",
+          "url": "https://www.linkedin.com/in/%C3%A1lvaro-s%C3%A1enz-torre-de-torre-7a10b13a4/"
+        }
+      ],
+      "venue": {
+        "text": "Bachelor's Reinforcement Learning project",
+        "muted": true
+      },
+      "desc": "A reinforcement learning approach to solve the Atari 2600's Donkey Kong game, using the PPO algorithm to learn the optimal policy.",
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/RL-Project"
+        }
+      ]
+    },
+    {
+      "title": "Combining Self-Supervised Learning Pretraining with Continual Learning for Image Captioning",
+      "media": "assets/image-captioning.png",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Amritpal Singh",
+          "url": "https://www.linkedin.com/in/amritpal-singh-5499b41a1/"
+        },
+        {
+          "name": "Óscar Arrocha",
+          "url": "https://www.linkedin.com/in/oscar-arrocha-ia/"
+        }
+      ],
+      "venue": {
+        "text": "Bachelor's Advanced Machine Learning project",
+        "muted": true
+      },
+      "desc": "A self-supervised learning pretraining approach for image captioning, which combines self-supervised learning with continual learning to improve the performance of the model and be able to adapt to new image domains without forgetting the previous ones.",
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/AML-Project"
+        }
+      ]
+    },
+    {
+      "title": "Business Classification Model",
+      "media": "assets/dl-uab-project.png",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        },
+        {
+          "name": "Amritpal Singh",
+          "url": "https://www.linkedin.com/in/amritpal-singh-5499b41a1/"
+        },
+        {
+          "name": "Óscar Arrocha",
+          "url": "https://www.linkedin.com/in/oscar-arrocha-ia/"
+        }
+      ],
+      "venue": {
+        "text": "Bachelor's Deep Learning project",
+        "muted": true
+      },
+      "desc": "A image classification model based on a Multimodal Deep Learning approach, which classifies businesses solely based on an image.",
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/business-classification"
+        }
+      ]
+    },
+    {
+      "title": "Ghost Hunting",
+      "media": "assets/ghost-hunting.webp",
+      "authors": [
+        {
+          "name": "Eric López",
+          "url": "#",
+          "me": true
+        }
+      ],
+      "venue": {
+        "text": "Indie Video Game",
+        "muted": true
+      },
+      "desc": "An adventure game where the player must pick a weapon and navigate through a world full of all kinds of ghosts, passing multiple levels to win.",
+      "links": [
+        {
+          "type": "",
+          "text": "GameJolt",
+          "url": "https://gamejolt.com/games/ghosthunting/532570"
+        }
+      ]
+    }
   ],
   "experience": [
     {
@@ -112,112 +316,176 @@
       "company": "Computer Vision Center (CVC)",
       "type": "Internship",
       "start": "2024-09-05",
-      "end": "2026-06-30",
+      "end": "2026-08-31",
       "location": "Barcelona, Catalonia, Spain",
       "logo": "assets/cvc.png",
-      "description": "Implemented a RAG system for a multimodal document question answering LLM, improving the performance of baseline models considerably on multi-page settings. I wrote a paper on it, which I presented orally at ICDAR 2025, in Wuhan, China. I also did research on Mixture of Experts, verification of multimodal Fake News and Agentic AI."
+      "description": "Research on Document Understanding and Agentic AI at the CVC, supervised by Ernest Valveny.",
+      "highlights": [
+        "Designed textual and visual (OCR-free) RAG pipelines for multi-page Document VQA, with a fine-tuned retriever and a reranker: up to +22.5 ANLS over feeding all pages to the model. First-author paper, presented orally at ICDAR 2025 in Wuhan.",
+        "Co-authored AdaNav, an agentic framework for question answering over long documents (ICDAR 2026).",
+        "Prototyped a multimodal fake news verification pipeline with a postdoctoral researcher, and co-presented the idea at 4YFN, Mobile World Congress 2026.",
+        "Researched Mixture of Experts for the team and presented it in a reading group."
+      ]
     }
   ],
   "education": [
     {
+      "title": "Erasmus Mundus Joint Master in AI for Image Processing and Computer Vision (IPCVai)",
+      "company": "Pázmány Péter Catholic University · UAM · Université de Bordeaux",
+      "type": "Master's degree",
+      "current": true,
+      "start": "2026-09-01",
+      "end": null,
+      "location": "Budapest, Hungary (semester 1) · Madrid, Spain · Bordeaux, France",
+      "logo": "assets/ipcvai.svg",
+      "description": "A fully-funded two-year joint master's degree on Artificial Intelligence for Image Processing and Computer Vision, taught across three European universities. I am the class representative."
+    },
+    {
       "title": "Bachelor in Artificial Intelligence",
       "company": "Autonomous University of Barcelona",
       "start": "2022-09-01",
-      "end": "2026-06-30",
+      "end": "2026-07-31",
       "location": "Barcelona, Catalonia, Spain",
       "logo": "assets/uab.png",
-      "description": "A technical degree covering core computer science fundamentals, with a strong emphasis on Data Science and Artificial Intelligence subjects such as Deep Learning, Natural Language Processing, and Computer Vision. GPA 8.9/10 (top 5%). I presented my thesis on an Agentic Socratic AI Tutor for Education, which got a grade of 9.8/10!"
-    },
-	{
-		"title": "AIHUB workshop",
-		"company": "CSIC",
-		"start": "2023-07-01",
-		"end": "2023-07-01",
-		"location": "Barcelona, Catalonia, Spain",
-		"logo": "assets/csic.png",
-		"description": "A summer workshop on Data Science, Robotics and AI, including lectures, practical sessions, seminars and hackathons."
-	},
-	{
-		"title": "Science and Technology High School",
-		"company": "IES Matadepera",
-		"start": "2020-09-01",
-		"end": "2022-06-30",
-		"location": "Matadepera, Catalonia, Spain",
-		"logo": "assets/ies_matadepera.png",
-		"description": "A high school degree with a strong emphasis on Science and Technology. Avg grade: 9.1/10. I obtained a final grade of 10 in six subjects including Physics (x2), Mathematics (x2), Technical Drawing and Electrical Engineering. I also got the highest grade in the final Research Work and an award (see Honors and Awards)."
-	},
-	{
-		"title": "Workshop in UAVs",
-		"company": "UPC",
-		"start": "2018-09-01",
-		"end": "2018-09-01",
-		"location": "Terrassa, Catalonia, Spain",
-		"logo": "assets/upc.jpeg",
-		"description": "Assembly, configuration and flight of a UAV (drone)."
-	},
-	{
-		"title": "Workshop in Engineering",
-		"company": "Agrupació Astronòmica de Sabadell",
-		"start": "2016-07-01",
-		"end": "2017-07-01",
-		"location": "Sabadell, Catalonia, Spain",
-		"logo": "assets/astrosabadell.png",
-		"description": "Arduino, Python scientific programming and App development with App Inventor."
-	}
-  ],
-  "honors": [
-	{
-		"title": "Erasmus Mundus Scholarship",
-		"place": "European Commission",
-		"date": "2026-03-30",
-		"description": "Fully-funded scholarship for the two-year full-time Erasmus Mundus Joint Master's Degree Program in Artificial Intelligence for Image Processing and Computer Vision (IPCVai)."
+      "description": "A technical degree taught in English, covering core computer science fundamentals, with a strong emphasis on Data Science and Artificial Intelligence subjects such as Deep Learning, Natural Language Processing and Computer Vision. GPA 8.9/10, ranked 6th of 129 students, with honours in six subjects. My thesis on an Agentic Socratic AI Tutor for Education got a grade of 9.8/10!",
+      "type": "Bachelor's degree"
     },
     {
-		"title": "5% of my promotion",
-		"place": "UAB",
-		"date": "2025-07-01",
-		"description": "With a GPA of 8.9/10, I rank as one of the top students with multiple honors in core subjects, such as Deep Learning, Fundamentals of Machine Learning or Fundamentals of Natural Language Processing."
+      "title": "AIHUB workshop",
+      "company": "CSIC",
+      "start": "2023-07-01",
+      "end": "2023-07-01",
+      "location": "Barcelona, Catalonia, Spain",
+      "logo": "assets/csic.png",
+      "description": "A summer workshop on Data Science, Robotics and AI, including lectures, practical sessions, seminars and hackathons."
     },
-	{
-		"title": "Elena Maseras Scholarship",
-		"place": "CVC",
-		"date": "2025-07-01",
-		"description": "A scholarship that allows students to do advanced research at Computer Vision Center next to the most talented researchers in the field."
+    {
+      "title": "Science and Technology High School",
+      "company": "IES Matadepera",
+      "start": "2020-09-01",
+      "end": "2022-06-30",
+      "location": "Matadepera, Catalonia, Spain",
+      "logo": "assets/ies_matadepera.png",
+      "description": "A high school degree with a strong emphasis on Science and Technology. Avg grade: 9.1/10. I obtained a final grade of 10 in six subjects including Physics (x2), Mathematics (x2), Technical Drawing and Electrical Engineering. I also got the highest grade in the final Research Work and an award (see Honors and Awards)."
     },
-	{
-		"title": "Rosa Sensat Scholarship",
-		"place": "CVC",
-		"date": "2024-07-01",
-		"description": "A scholarship to introduce students to do research in AI at Computer Vision Center."
+    {
+      "title": "Workshop in UAVs",
+      "company": "UPC",
+      "start": "2018-09-01",
+      "end": "2018-09-01",
+      "location": "Terrassa, Catalonia, Spain",
+      "logo": "assets/upc.jpeg",
+      "description": "Assembly, configuration and flight of a UAV (drone)."
     },
-	{
-		"title": "First prize - Joana Biarnés Awards",
-		"place": "IES Matadepera",
-		"date": "2022-04-01",
-		"description": "Awards for the best research work (TDR) in high school in Terrassa, Matadepera and Viladecavalls. First prize in Technological category with the work: Machine Learning and Artificial Neural Network programming."
-	}
+    {
+      "title": "Workshop in Engineering",
+      "company": "Agrupació Astronòmica de Sabadell",
+      "start": "2016-07-01",
+      "end": "2017-07-01",
+      "location": "Sabadell, Catalonia, Spain",
+      "logo": "assets/astrosabadell.png",
+      "description": "Arduino, Python scientific programming and App development with App Inventor."
+    }
+  ],
+  "honors": [
+    {
+      "title": "Erasmus Mundus Scholarship",
+      "place": "European Commission",
+      "date": "2026-03-30",
+      "description": "Fully-funded scholarship for the two-year full-time Erasmus Mundus Joint Master's Degree Program in Artificial Intelligence for Image Processing and Computer Vision (IPCVai)."
+    },
+    {
+      "title": "2nd prize - Datathon FME (Mango challenge)",
+      "place": "Datathon FME",
+      "date": "2025-11-15",
+      "description": "Second place, in a team of three, in the Mango challenge: vision-aware demand forecasting."
+    },
+    {
+      "title": "Ranked 6th of 129 students",
+      "place": "UAB",
+      "date": "2025-07-01",
+      "description": "Top of the degree in the 2024-25 ranking, with a GPA of 8.9/10 and honours in six subjects: Programming I and II, Computational Logic, Machine Learning, Neural Networks and Deep Learning, and Natural Language Processing."
+    },
+    {
+      "title": "Elena Maseras Scholarship",
+      "place": "CVC",
+      "date": "2025-07-01",
+      "description": "A scholarship that allows students to do advanced research at Computer Vision Center next to the most talented researchers in the field."
+    },
+    {
+      "title": "Rosa Sensat Scholarship",
+      "place": "CVC",
+      "date": "2024-07-01",
+      "description": "A scholarship to introduce students to do research in AI at Computer Vision Center."
+    },
+    {
+      "title": "First prize - Joana Biarnés Awards",
+      "place": "IES Matadepera",
+      "date": "2022-04-01",
+      "description": "Awards for the best research work (TDR) in high school in Terrassa, Matadepera and Viladecavalls. First prize in Technological category with the work: Machine Learning and Artificial Neural Network programming."
+    }
   ],
   "hackathons": [
-	{
-		"title": "SwissHacks 2026",
-		"place": "Zurich, Switzerland",
-		"date": "2026-06-19",
-		"duration": "48 hours",
-		"challenger": "SIX",
-		"desc": "A multi-agent intelligence system that helps Relationship Managers react to portfolio-relevant news with context, conviction, and compliance in mind. Everything flows into a Wealth Advisory Dashboard to help the RM make the best decisions.",
-		"images": ["https://player.vimeo.com/video/1207135860?autoplay=1&loop=1&muted=1&background=1"],
-		"links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/SwissHacks-HispanIA" }]
-	},
-	{
-		"title": "UAB the Hack 2025 Fall",
-		"place": "Barcelona, Catalonia, Spain",
-		"date": "2025-11-08",
-		"duration": "24 hours",
-		"challenger": "Caixa d'Enginyers",
-		"desc": "Finding the best locations in Spain to place three new offices or mobile points for Caixa d'Enginyers, balancing social impact and economic sustainability. Our solution was a web app showing a ranking of best municipalities (according to a model), an interactive heatmap of the country, a language-specific chatbot to answer questions and multiple settings to allow manual control and enhancement of the algorithm.",
-		"images": ["https://player.vimeo.com/video/1135098103?autoplay=1&loop=1&muted=1&background=1"],
-		"links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/phoebe-cividanes/caixaenginyers-heatmap-demo" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/afora-pila-aaa" } ]
-	},
+    {
+      "title": "European Impact Sprint 2026",
+      "place": "Potsdam, Germany",
+      "date": "2026-09-01",
+      "challenger": "Hasso Plattner Institute",
+      "desc": "Selected through UAB to take part in the European Impact Sprint at the Hasso Plattner Institute. Our team built a browser extension that detects fake news and AI-generated images.",
+      "images": [],
+      "links": []
+    },
+    {
+      "title": "SwissHacks 2026",
+      "place": "Zurich, Switzerland",
+      "date": "2026-06-19",
+      "duration": "48 hours",
+      "challenger": "SIX",
+      "desc": "A multi-agent intelligence system that helps Relationship Managers react to portfolio-relevant news with context, conviction, and compliance in mind. Everything flows into a Wealth Advisory Dashboard to help the RM make the best decisions.",
+      "images": [
+        "https://player.vimeo.com/video/1207135860?autoplay=1&loop=1&muted=1&background=1"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/SwissHacks-HispanIA"
+        }
+      ]
+    },
+    {
+      "title": "Datathon FME 2025",
+      "place": "Barcelona, Catalonia, Spain",
+      "date": "2025-11-15",
+      "challenger": "Mango",
+      "award": "2nd prize",
+      "desc": "Vision-aware demand forecasting for the Mango challenge, in a team of three. We took second place.",
+      "images": [],
+      "links": []
+    },
+    {
+      "title": "UAB the Hack 2025 Fall",
+      "place": "Barcelona, Catalonia, Spain",
+      "date": "2025-11-08",
+      "duration": "24 hours",
+      "challenger": "Caixa d'Enginyers",
+      "desc": "Finding the best locations in Spain to place three new offices or mobile points for Caixa d'Enginyers, balancing social impact and economic sustainability. Our solution was a web app showing a ranking of best municipalities (according to a model), an interactive heatmap of the country, a language-specific chatbot to answer questions and multiple settings to allow manual control and enhancement of the algorithm.",
+      "images": [
+        "https://player.vimeo.com/video/1135098103?autoplay=1&loop=1&muted=1&background=1"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/phoebe-cividanes/caixaenginyers-heatmap-demo"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/afora-pila-aaa"
+        }
+      ]
+    },
     {
       "title": "HackUPC 2025",
       "place": "Barcelona, Catalonia, Spain",
@@ -225,39 +493,78 @@
       "duration": "36 hours",
       "challenger": "Cupra | Seat",
       "desc": "A web app to make easier and more fun for the user the interaction with the manual of the new Cupra car model. This included a chatbot to answer questions about the car specifics, a 3D model to visualize the car, and multiple mini-games like a puzzle, a quiz and an interactive parking assistance.",
-      "images": ["assets/hackupc25-chat.png", "assets/hackupc25-model.png"],
-      "links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/mustaphouni04/agents-payretailers" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/better-life-bp8gux" } ]
+      "images": [
+        "assets/hackupc25-chat.png",
+        "assets/hackupc25-model.png"
+      ],
+      "links": []
     },
-	{
-		"title": "UAB the Hack 2025 Spring",
-		"place": "Barcelona, Catalonia, Spain",
-		"date": "2025-03-16",
-		"duration": "24 hours",
-		"challenger": "PayRetailers",
-		"desc": "A web app with an integrated AI agent and chatbot to improve accessibility to governamental information for Latin American communities. The agent is able to dynamically browse the web in real-time to answer any type of questions, accessing to the government web pages. It can also access their public databases and perform retrieval and complex reasonings.",
-		"images": ["assets/uabthehack25-chat.png", "assets/uabthehack25-browser.png"],
-		"links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/mustaphouni04/agents-payretailers" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/better-life-bp8gux" } ]
-	},
-	{
-		"title": "Datathon FME 2024",
-		"place": "Barcelona, Catalonia, Spain",
-		"date": "2024-11-16",
-		"duration": "24 hours",
-		"challenger": "Mango",
-		"desc": "The challenge consisted on obtaining the best possible accuracy in a multi-label classification task, where the labels where different design attributes of a clothing set, given only the image and some metadata. Our solution involved a Vision-Transformer, based on Dino-v2, finetuned on the task.",
-		"images": ["assets/datathonfme24.png"],
-		"links": [ { "type": "github", "text": "GitHub (soon!)", "url": "#" }]
-	},
-	{
-		"title": "UAB the Hack 2024",
-		"place": "Barcelona, Catalonia, Spain",
-		"date": "2024-05-18",
-		"duration": "24 hours",
-		"challenger": "Caixa d'Enginyers",
-		"desc": "The classic Travelling Salesman Problem, applied to a real-world scenario in Catalonia, for multiple workers. Our solution involved not only an optimal and efficient graph-based path finding algorithm, but also and Android app for the worker to visualize the route in real-time in the road, with planned stops and rest times.",
-		"images": ["assets/uabthehack24-map.png", "assets/uabthehack24-path.png"],
-		"links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/HackUAB-CE-challenge" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/smart-route-finder" } ]
-	},
+    {
+      "title": "UAB the Hack 2025 Spring",
+      "place": "Barcelona, Catalonia, Spain",
+      "date": "2025-03-16",
+      "duration": "24 hours",
+      "challenger": "PayRetailers",
+      "desc": "A web app with an integrated AI agent and chatbot to improve accessibility to governmental information for Latin American communities. The agent is able to dynamically browse the web in real-time to answer any type of questions, accessing the government web pages. It can also access their public databases and perform retrieval and complex reasonings.",
+      "images": [
+        "assets/uabthehack25-chat.png",
+        "assets/uabthehack25-browser.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/mustaphouni04/agents-payretailers"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/better-life-bp8gux"
+        }
+      ]
+    },
+    {
+      "title": "Datathon FME 2024",
+      "place": "Barcelona, Catalonia, Spain",
+      "date": "2024-11-16",
+      "duration": "24 hours",
+      "challenger": "Mango",
+      "desc": "The challenge consisted on obtaining the best possible accuracy in a multi-label classification task, where the labels were different design attributes of a clothing set, given only the image and some metadata. Our solution involved a Vision-Transformer, based on Dino-v2, finetuned on the task.",
+      "images": [
+        "assets/datathonfme24.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/Mango-Datathon-UPC-2024"
+        }
+      ]
+    },
+    {
+      "title": "UAB the Hack 2024",
+      "place": "Barcelona, Catalonia, Spain",
+      "date": "2024-05-18",
+      "duration": "24 hours",
+      "challenger": "Caixa d'Enginyers",
+      "desc": "The classic Travelling Salesman Problem, applied to a real-world scenario in Catalonia, for multiple workers. Our solution involved not only an optimal and efficient graph-based path finding algorithm, but also an Android app for the worker to visualize the route in real-time in the road, with planned stops and rest times.",
+      "images": [
+        "assets/uabthehack24-map.png",
+        "assets/uabthehack24-path.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/HackUAB-CE-challenge"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/smart-route-finder"
+        }
+      ]
+    },
     {
       "title": "HackUPC 2024",
       "place": "Barcelona, Catalonia, Spain",
@@ -265,29 +572,64 @@
       "duration": "36 hours",
       "challenger": "Inditex",
       "desc": "A web app to browse similar clothes to a given one, among a database of thousands of images in the Inditex catalog. We finetuned a Resnet-18 neural network to learn the style and specific features of the clothes, and then performed an efficient retrieval.",
-      "images": ["assets/hackupc24-indinet.png"],
-      "links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/hackupc24_inditex" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/fashion_indinet" } ]
+      "images": [
+        "assets/hackupc24-indinet.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/hackupc24_inditex"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/fashion_indinet"
+        }
+      ]
     },
-	{
-		"title": "Merithon 2024",
-		"place": "Manresa, Catalonia, Spain",
-		"date": "2024-04-27",
-		"duration": "9 hours",
-		"challenger": "",
-		"desc": "The challenge was to propose a solution to the classification of thousands of Fake News, which were in multiple formats like tweets, news articles, etc. Our solution, invlolving a RoBERTa-based model finetuned on the task, was able to achieve a 94% accuracy.",
-		"images": ["assets/merithon24-graph.png", "assets/merithon24-matrix.png"],
-		"links": [ { "type": "github", "text": "GitHub (soon!)", "url": "#" }]
-	},
-	{
-		"title": "Datathon FME 2023",
-		"place": "Barcelona, Catalonia, Spain",
-		"date": "2023-11-11",
-		"duration": "24 hours",
-		"challenger": "NTT Data",
-		"desc": "Our solution was able to give consistent and informed forecasting of product quantity needs for the healthcare industry for 2023. An intensive data analysis and modeling was the main focus of the challenge.",
-		"images": ["assets/datathonfme23.jpg"],
-		"links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/datathon-challenge-2023" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/nttdata-rookiewinners-analyzing-a-healthcare-dataset" } ]
-	},
+    {
+      "title": "Merithon 2024",
+      "place": "Manresa, Catalonia, Spain",
+      "date": "2024-04-27",
+      "duration": "9 hours",
+      "challenger": "",
+      "desc": "The challenge was to propose a solution to the classification of thousands of Fake News, which were in multiple formats like tweets, news articles, etc. Our solution, involving a RoBERTa-based model finetuned on the task, was able to achieve a 94% accuracy.",
+      "images": [
+        "assets/merithon24-graph.png",
+        "assets/merithon24-matrix.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub (soon!)",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "title": "Datathon FME 2023",
+      "place": "Barcelona, Catalonia, Spain",
+      "date": "2023-11-11",
+      "duration": "24 hours",
+      "challenger": "NTT Data",
+      "desc": "Our solution was able to give consistent and informed forecasting of product quantity needs for the healthcare industry for 2023. An intensive data analysis and modeling was the main focus of the challenge.",
+      "images": [
+        "assets/datathonfme23.jpg"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/datathon-challenge-2023"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/nttdata-rookiewinners-analyzing-a-healthcare-dataset"
+        }
+      ]
+    },
     {
       "title": "HackUPC 2023",
       "place": "Barcelona, Catalonia, Spain",
@@ -295,8 +637,21 @@
       "duration": "36 hours",
       "challenger": "",
       "desc": "A Reinforcement-Learning-driven Pacman, where using Q-learning techniques, the agent learns to score points and avoid ghosts in an optimal way. Yes, we focused more on the algorithm than on the game graphics :)",
-      "images": ["assets/hackupc23-pacman.png"],
-      "links": [ { "type": "github", "text": "GitHub", "url": "https://github.com/Pikurrot/pac-man-ai" }, { "type": "devpost", "text": "Devpost", "url": "https://devpost.com/software/pac-man-with-machine-learning" } ]
+      "images": [
+        "assets/hackupc23-pacman.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/Pikurrot/pac-man-ai"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/pac-man-with-machine-learning"
+        }
+      ]
     }
   ]
-} 
+}

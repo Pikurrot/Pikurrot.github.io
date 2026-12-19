@@ -215,3 +215,21 @@ iframe.proj-media { height: clamp(160px, 20vw, 320px); border: 0; background: #0
 /* Spacing between multiple hackathon cards inside a single card */
 .card .hack-card + .hack-card { margin-top: 24px; }
 .hack-extra { color: #555; font-size: 13px; } 
+
+/* Location chip */
+.intro-location { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 8px; padding: 6px 12px; border-radius: 999px; background: rgba(0,102,204,0.08); border: 1px solid rgba(0,0,0,0.06); color: #084c9b; font-weight: 600; font-size: 13px; }
+.intro-location svg { display: block; }
+
+/* At a glance */
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin-top: 12px; }
+.glance-tile { padding: 14px 12px; border-radius: 14px; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.06); text-align: center; }
+.glance-num { font-family: var(--display-font); font-weight: 800; font-size: clamp(24px, 3.2vw, 32px); color: #0b0b0b; line-height: 1.1; }
+.glance-label { margin-top: 4px; color: #555; font-size: 12px; font-weight: 600; }
+
+/* Pills and badges */
+.proj-stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.stat-pill { padding: 5px 10px; border-radius: 999px; background: rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.08); color: #333; font-weight: 600; font-size: 12px; }
+.award-badge { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 4px 10px; border-radius: 999px; background: rgba(242,194,48,0.22); border: 1px solid rgba(190,140,0,0.35); color: #7a5600; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0; }
+.tag-current { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 3px 9px; border-radius: 999px; background: rgba(10,123,220,0.10); color: #084c9b; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 11px; }
+.exp-highlights { margin: 4px 0 0; padding-left: 18px; color: #2b2b2b; display: grid; gap: 6px; }
+.hack-card.no-media { grid-template-columns: 1fr; }

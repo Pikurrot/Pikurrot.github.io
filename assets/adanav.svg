@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Plus Jakarta Sans', Helvetica, Arial, sans-serif">
+  <rect width="480" height="300" rx="14" fill="#f7f9fc"/>
+  <g fill="#fff" stroke="#d5dbe5" stroke-width="1.5">
+    <rect x="28" y="62" width="62" height="84" rx="5"/><rect x="100" y="62" width="62" height="84" rx="5"/>
+    <rect x="172" y="62" width="62" height="84" rx="5"/><rect x="244" y="62" width="62" height="84" rx="5"/>
+    <rect x="316" y="62" width="62" height="84" rx="5"/><rect x="388" y="62" width="62" height="84" rx="5"/>
+  </g>
+  <g stroke="#e3e8f0" stroke-width="3" stroke-linecap="round">
+    <path d="M38 80h42M38 90h36M38 100h42M110 80h42M110 90h30M110 100h42M182 80h42M182 90h38M182 100h40M254 80h42M254 90h34M254 100h42M326 80h42M326 90h40M326 100h30M398 80h42M398 90h36M398 100h42"/>
+  </g>
+  <rect x="244" y="62" width="62" height="84" rx="5" fill="rgba(10,123,220,0.10)" stroke="#0a7bdc" stroke-width="2.5"/>
+  <rect x="254" y="112" width="42" height="14" rx="3" fill="rgba(10,123,220,0.25)" stroke="#0a7bdc" stroke-width="1.5"/>
+  <text x="28" y="44" font-size="13" font-weight="700" fill="#444">Long document</text>
+  <path d="M275 150v34" stroke="#0a7bdc" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <path d="M269 178l6 8 6-8" fill="none" stroke="#0a7bdc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="28" y="196" width="130" height="34" rx="17" fill="rgba(0,0,0,0.05)" stroke="rgba(0,0,0,0.10)"/><text x="93" y="217" fill="#444">1 · pages</text>
+    <rect x="175" y="196" width="130" height="34" rx="17" fill="rgba(0,102,204,0.08)" stroke="rgba(0,0,0,0.06)"/><text x="240" y="217" fill="#084c9b">2 · sections</text>
+    <rect x="322" y="196" width="130" height="34" rx="17" fill="#0a7bdc"/><text x="387" y="217" fill="#fff">3 · passages</text>
+  </g>
+  <g stroke="#9aa5b8" stroke-width="2" fill="none" stroke-linecap="round"><path d="M160 213h13M307 213h13"/></g>
+  <text x="240" y="268" font-size="14" font-weight="800" fill="#0b0b0b" text-anchor="middle">AdaNav · query-adaptive navigation</text>
+</svg>

@@ -72,6 +72,8 @@ function renderProject(p) {
       <span>${l.text}</span>
     </a>`).join('');
   const desc = p.desc ? `<p class="proj-desc">${p.desc}</p>` : '';
+  const stats = (p.stats || []).length
+    ? `<div class="proj-stats">${p.stats.map(t => `<span class="stat-pill">${t}</span>`).join('')}</div>` : '';
   const mediaSrc = p.media;
   const isVimeoMedia = /(^https?:\/\/)?(www\.)?(player\.)?vimeo\.com/.test(mediaSrc);
   const mediaHtml = isVimeoMedia
@@ -89,6 +91,7 @@ function renderProject(p) {
         <div class="proj-authors">${authors}</div>
         ${badge}
         ${desc}
+        ${stats}
         <div class="proj-links">${links}</div>
       </div>
     </article>
@@ -107,10 +110,11 @@ function renderExperience(e) {
       </div>
       <div class="exp-right">
         <h3 class="exp-title">${e.title}</h3>
-        <div><span class="exp-company">${e.company}</span> · <span class="exp-type">${e.type || ''}</span></div>
+        <div><span class="exp-company">${e.company}</span>${e.type ? ` · <span class="exp-type">${e.type}</span>` : ''}</div>
         <div class="exp-meta">${dateText} · ${duration}</div>
         <div class="exp-location">${e.location || ''}</div>
         <p class="exp-desc">${e.description || ''}</p>
+        ${(e.highlights || []).length ? `<ul class="exp-highlights">${e.highlights.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}
       </div>
     </article>
   `);
@@ -126,8 +130,8 @@ function renderEducation(ed) {
         <img class="exp-logo" src="${ed.logo || 'assets/school.png'}" alt="Institution logo" />
       </div>
       <div class="exp-right">
-        <h3 class="exp-title">${ed.title}</h3>
-        <div><span class="exp-company">${ed.company}</span> · <span class="exp-type">${ed.type || ''}</span></div>
+        <h3 class="exp-title">${ed.title}${ed.current ? ' <span class="tag-current">In progress</span>' : ''}</h3>
+        <div><span class="exp-company">${ed.company}</span>${ed.type ? ` · <span class="exp-type">${ed.type}</span>` : ''}</div>
         <div class="exp-meta">${dateText}</div>
         <div class="exp-location">${ed.location || ''}</div>
         <p class="exp-desc">${ed.description || ''}</p>
@@ -188,12 +192,10 @@ function renderHackathon(h) {
   const extra = [h.duration ? `Duration: ${h.duration}` : '', h.challenger ? `Challenger: ${h.challenger}` : '']
     .filter(Boolean).join(' · ');
   return el(`
-    <article class="hack-card">
-      <div class="hack-right">
-        <div class="${mediaClass}">${media}</div>
-      </div>
+    <article class="hack-card${imgs.length ? '' : ' no-media'}">
+      ${imgs.length ? `<div class="hack-right"><div class="${mediaClass}">${media}</div></div>` : ''}
       <div class="hack-left">
-        <h3 class="hack-title">${h.title}</h3>
+        <h3 class="hack-title">${h.title}${h.award ? ` <span class="award-badge">🏆 ${h.award}</span>` : ''}</h3>
         <div class="hack-meta">${h.place} · ${dateText}</div>
         ${extra ? `<div class="hack-extra">${extra}</div>` : ''}
         <p class="hack-desc">${h.desc || ''}</p>
@@ -260,6 +262,8 @@ window.hydrateSiteData = async function hydrateSiteData() {
       honorsList.innerHTML = '';
       data.honors.forEach(h => honorsList.appendChild(renderHonor(h)));
     }
+    const hackCount = document.getElementById('stat-hackathons');
+    if (hackCount) hackCount.textContent = String(data.hackathons.length);
     await renderFooter();
   } catch (e) {
     console.error(e);
