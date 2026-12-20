@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Generate intro-edges.js (pen strokes for the intro animation) from an edge-strength map of the portrait
-(white lines on black, same framing as assets/profile.jpg, background already removed).
+(white lines on black, same framing/aspect as assets/profile.jpg, background already removed).
 Needs ImageMagick (`magick`).
 Usage: python3 tools/make_intro_edges.py path/to/edge_map.png [threshold%=18]"""
 import subprocess, math, sys, os
 src = sys.argv[1]; thr = sys.argv[2] if len(sys.argv) > 2 else '18'
-W, H = 900, 918
+W = 900
+sw, sh = map(int, subprocess.run(['magick', 'identify', '-format', '%w %h', src+'[0]'], capture_output=True, check=True).stdout.split())
+H = round(W*sh/sw)
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 raw = subprocess.run(['magick', src, '-colorspace', 'Gray', '-resize', f'{W}x{H}!', '-threshold', thr + '%',
                       '-morphology', 'Thinning:-1', 'Skeleton', '-depth', '8', 'pgm:-'],
@@ -29,7 +31,7 @@ for p in sorted(on, key=lambda p: (len(nb(p)) != 1, p[1], p[0])):
     seen.add(p)
     fwd = extend(p); back = extend(p)
     chain = back[::-1] + [p] + fwd
-    jacket = sum(q[1] for q in chain) / len(chain) > 640   # textured jacket: keep only long, clean lines
+    jacket = sum(q[1] for q in chain) / len(chain) > 0.7*H   # textured jacket: keep only long, clean lines
     if len(chain) >= (40 if jacket else 12): chains.append(chain)
 
 def rdp(pts, eps):
