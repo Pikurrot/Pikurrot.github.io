@@ -233,3 +233,18 @@ iframe.proj-media { height: clamp(160px, 20vw, 320px); border: 0; background: #0
 .tag-current { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 3px 9px; border-radius: 999px; background: rgba(10,123,220,0.10); color: #084c9b; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 11px; }
 .exp-highlights { margin: 4px 0 0; padding-left: 18px; color: #2b2b2b; display: grid; gap: 6px; }
 .hack-card.no-media { grid-template-columns: 1fr; }
+
+/* ---- scroll reveals (reveal.js) ---- */
+.rv { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+.rv.rv-left { transform: translateX(-24px); }
+.rv.in { opacity: 1; transform: none; }
+
+/* ---- home header sequence: plays as the intro sketch settles (or immediately without intro) ---- */
+@keyframes hero-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+html.intro-active:not(.intro-settling) .intro-text > * { opacity: 0; }
+html:not(.intro-active) .intro-text > *, html.intro-settling .intro-text > * { animation: hero-in .6s ease both; }
+.intro-text > :nth-child(2) { animation-delay: .1s !important; }
+.intro-text > :nth-child(3) { animation-delay: .2s !important; }
+.intro-text > :nth-child(4) { animation-delay: .3s !important; }
+.intro-text > :nth-child(n+5) { animation-delay: .4s !important; }
+@media (prefers-reduced-motion: reduce) { .intro-text > * { animation: none !important; opacity: 1 !important; } }

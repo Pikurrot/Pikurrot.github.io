@@ -265,6 +265,7 @@ window.hydrateSiteData = async function hydrateSiteData() {
     const hackCount = document.getElementById('stat-hackathons');
     if (hackCount) hackCount.textContent = String(data.hackathons.length);
     await renderFooter();
+    if (window.initReveal) window.initReveal();
   } catch (e) {
     console.error(e);
   }

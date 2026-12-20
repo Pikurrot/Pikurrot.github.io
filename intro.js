@@ -36,7 +36,7 @@
   var done = false;
   function finish() {
     if (done) return; done = true;
-    el.remove(); root.classList.remove('intro-active');
+    el.remove(); root.classList.remove('intro-active', 'intro-settling');
   }
   el.addEventListener('click', finish); // click to skip
 
@@ -70,6 +70,7 @@
 
   function settle() {
     if (done) return;
+    root.classList.add('intro-settling');
     var r = targetRect(), opts;
     if (r) {
       var sx = r.width / bw, sy = r.height / bh;
