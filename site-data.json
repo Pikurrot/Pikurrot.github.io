@@ -433,12 +433,15 @@
   "hackathons": [
     {
       "title": "European Impact Sprint 2026",
-      "place": "Potsdam, Germany",
-      "date": "2026-09-01",
+      "place": "Potsdam/Berlin, Germany",
+      "date": "2026-08-25",
       "challenger": "Hasso Plattner Institute",
       "desc": "Selected through UAB to take part in the European Impact Sprint at the Hasso Plattner Institute. Our team built a browser extension that detects fake news and AI-generated images.",
-      "images": [],
-      "links": []
+      "images": [
+        "assets/eis2026.jpg"
+      ],
+      "links": [],
+      "duration": "4 days"
     },
     {
       "title": "SwissHacks 2026",
@@ -465,8 +468,21 @@
       "challenger": "Mango",
       "award": "2nd prize",
       "desc": "Vision-aware demand forecasting for the Mango challenge, in a team of three. We took second place.",
-      "images": [],
-      "links": []
+      "images": [
+        "assets/mango-forecast.svg"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "text": "GitHub",
+          "url": "https://github.com/mustaphouni04/MANGO-Datathon-2025"
+        },
+        {
+          "type": "devpost",
+          "text": "Devpost",
+          "url": "https://devpost.com/software/mas_diez_por_ciento"
+        }
+      ]
     },
     {
       "title": "UAB the Hack 2025 Fall",

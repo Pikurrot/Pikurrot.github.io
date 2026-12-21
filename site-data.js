@@ -180,7 +180,7 @@ function renderHackathon(h) {
   const dateText = fmtMonthYear(h.date);
   const imgs = (h.images || []).slice(0, 2);
   const soloVideo = imgs.length === 1 && /vimeo\.com/.test(imgs[0]);
-  const mediaClass = (imgs.length === 1 ? 'hack-media single' : 'hack-media') + (soloVideo ? ' solo-video' : '');
+  const mediaClass = (imgs.length === 1 ? 'hack-media single' : 'hack-media') + (soloVideo ? ' solo-video' : (imgs.length === 1 && !isVideo(imgs[0]) ? ' solo-img' : ''));
   const media = imgs.map(src => {
     const isVimeo = /(^https?:\/\/)?(www\.)?(player\.)?vimeo\.com/.test(src);
     if (isVimeo) {

@@ -286,3 +286,7 @@ html:not(.intro-active) .intro-text > *, html.intro-settling .intro-text > * { a
   box-shadow: 0 6px 0 0 #1a1a1a, 3px 3px 0 -3px #1a1a1a; clip-path: none; }
 .lp-bubble.show { opacity: 1; transform: translate(-30%, 0); }
 @media (prefers-reduced-motion: reduce) { .lp-tile-dot { animation: none !important; } }
+
+/* single picture: show it whole (no cropping) */
+.hack-media.solo-img { height: auto; }
+.hack-media.solo-img img { height: auto; object-fit: contain; display: block; }
