@@ -152,7 +152,7 @@ function renderHonor(h) {
 }
 
 // Native aspect ratios of the Vimeo videos, so the embed box matches the video exactly (no black bars).
-const VIMEO_RATIOS = { 1257024228: '426/224', 1207135848: '402/240', 1207135868: '426/234', 1207135973: '400/210', 1207135860: '426/240', 1135098103: '426/216' };
+const VIMEO_RATIOS = { 1257024228: '426/224', 1257095111: '426/224', 1207135848: '402/240', 1207135868: '426/234', 1207135973: '400/210', 1207135860: '426/240', 1135098103: '426/216' };
 function vimeoRatio(url) {
   const m = /vimeo\.com\/(?:video\/)?(\d+)/.exec(url);
   return (m && VIMEO_RATIOS[m[1]]) || '16/9';

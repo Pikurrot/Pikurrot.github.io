@@ -72,11 +72,11 @@
     },
     {
       "title": "AdaNav: Query-Adaptive Multi-granularity Navigation for Long Document Understanding",
-      "media": "assets/adanav.svg",
+      "media": "https://player.vimeo.com/video/1257095111?autoplay=1&loop=1&muted=1&background=1",
       "authors": [
         {
           "name": "Y. Xu",
-          "url": "#"
+          "url": "https://ym-xu.github.io/"
         },
         {
           "name": "Eric López",
@@ -89,7 +89,7 @@
         },
         {
           "name": "M. Hormazábal",
-          "url": "#"
+          "url": "https://maxhormazabal.com/"
         },
         {
           "name": "Ernest Valveny",
@@ -97,7 +97,7 @@
         },
         {
           "name": "D. Karatzas",
-          "url": "#"
+          "url": "https://www.karatzas.co.uk/people/dimosthenis-karatzas"
         }
       ],
       "venue": {
@@ -107,6 +107,11 @@
       },
       "desc": "An agentic framework for question answering over long documents, which adapts how it navigates the document (from pages to sections to passages) to each query. Developed with the Agentic AI team at the Computer Vision Center.",
       "links": [
+        {
+          "type": "page",
+          "text": "Page",
+          "url": "https://ym-xu.github.io/publications/icdar-adanav/"
+        },
         {
           "type": "arxiv",
           "text": "arXiv",
