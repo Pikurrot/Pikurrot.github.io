@@ -128,7 +128,7 @@ p { margin: 6px 0 16px; color: #2b2b2b; }
 
 .proj-right { justify-self: start; }
 .proj-media { width: clamp(240px, 30vw, 480px); height: auto; border-radius: 14px; box-shadow: 0 10px 24px rgba(0,0,0,0.10); border: 1px solid rgba(0,0,0,0.06); display: block; background: #fff; }
-iframe.proj-media { height: clamp(160px, 20vw, 320px); border: 0; background: #000; }
+iframe.proj-media { height: auto; border: 0; background: #000; }
 
 @media (max-width: 900px) {
   .project-card { grid-template-columns: 1fr; }
@@ -248,3 +248,7 @@ html:not(.intro-active) .intro-text > *, html.intro-settling .intro-text > * { a
 .intro-text > :nth-child(4) { animation-delay: .3s !important; }
 .intro-text > :nth-child(n+5) { animation-delay: .4s !important; }
 @media (prefers-reduced-motion: reduce) { .intro-text > * { animation: none !important; opacity: 1 !important; } }
+
+/* single Vimeo video: box takes the video's own aspect ratio, no padding/bars */
+.hack-media.solo-video { height: auto; padding: 0; background: #000; }
+.hack-media.solo-video iframe { height: auto; border-radius: 0; }

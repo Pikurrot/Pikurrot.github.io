@@ -77,7 +77,7 @@ function renderProject(p) {
   const mediaSrc = p.media;
   const isVimeoMedia = /(^https?:\/\/)?(www\.)?(player\.)?vimeo\.com/.test(mediaSrc);
   const mediaHtml = isVimeoMedia
-    ? `<iframe class="proj-media" src="${vimeoEmbedUrl(mediaSrc)}" title="Vimeo video" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`
+    ? `<iframe class="proj-media" style="aspect-ratio:${vimeoRatio(mediaSrc)}" src="${vimeoEmbedUrl(mediaSrc)}" title="Vimeo video" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`
     : isVideo(mediaSrc)
       ? `<video class="proj-media" src="${mediaSrc}" autoplay loop muted playsinline></video>`
       : `<img class="proj-media" src="${mediaSrc}" alt="Project preview" />`;
@@ -151,6 +151,13 @@ function renderHonor(h) {
   `);
 }
 
+// Native aspect ratios of the Vimeo videos, so the embed box matches the video exactly (no black bars).
+const VIMEO_RATIOS = { 1257024228: '426/224', 1207135848: '402/240', 1207135868: '426/234', 1207135973: '400/210', 1207135860: '426/240', 1135098103: '426/216' };
+function vimeoRatio(url) {
+  const m = /vimeo\.com\/(?:video\/)?(\d+)/.exec(url);
+  return (m && VIMEO_RATIOS[m[1]]) || '16/9';
+}
+
 function vimeoEmbedUrl(url) {
   try {
     const u = new URL(url);
@@ -172,12 +179,13 @@ function vimeoEmbedUrl(url) {
 function renderHackathon(h) {
   const dateText = fmtMonthYear(h.date);
   const imgs = (h.images || []).slice(0, 2);
-  const mediaClass = imgs.length === 1 ? 'hack-media single' : 'hack-media';
+  const soloVideo = imgs.length === 1 && /vimeo\.com/.test(imgs[0]);
+  const mediaClass = (imgs.length === 1 ? 'hack-media single' : 'hack-media') + (soloVideo ? ' solo-video' : '');
   const media = imgs.map(src => {
     const isVimeo = /(^https?:\/\/)?(www\.)?(player\.)?vimeo\.com/.test(src);
     if (isVimeo) {
       const embed = vimeoEmbedUrl(src);
-      return `<iframe src="${embed}" title="Vimeo video" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+      return `<iframe style="aspect-ratio:${vimeoRatio(src)}" src="${embed}" title="Vimeo video" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
     }
     if (isVideo(src)) {
       return `<video src="${src}" autoplay loop muted playsinline></video>`;
