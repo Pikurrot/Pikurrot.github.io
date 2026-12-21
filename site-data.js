@@ -272,6 +272,8 @@ window.hydrateSiteData = async function hydrateSiteData() {
     }
     const hackCount = document.getElementById('stat-hackathons');
     if (hackCount) hackCount.textContent = String(data.hackathons.length);
+    const lp = document.getElementById('life-path');
+    if (lp && window.renderLifePath) window.renderLifePath(lp);
     await renderFooter();
     if (window.initReveal) window.initReveal();
   } catch (e) {

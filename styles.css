@@ -252,3 +252,37 @@ html:not(.intro-active) .intro-text > *, html.intro-settling .intro-text > * { a
 /* single Vimeo video: box takes the video's own aspect ratio, no padding/bars */
 .hack-media.solo-video { height: auto; padding: 0; background: #000; }
 .hack-media.solo-video iframe { height: auto; border-radius: 0; }
+
+/* ---- life path (lifepath.js) ---- */
+.life-path { margin: 6px 0 18px; max-width: 100%; min-width: 0; }
+.card { min-width: 0; }
+.lp-cap { font-size: 13px; color: #666; margin: 0 0 4px; }
+.lp-scroll { overflow-x: auto; overflow-y: hidden; padding-bottom: 6px; cursor: grab; scrollbar-width: thin; scrollbar-color: rgba(10,123,220,.35) transparent;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%); }
+.lp-scroll.drag { cursor: grabbing; user-select: none; }
+.lp-track { position: relative; }
+.lp-svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.lp-past { fill: none; stroke: #0a7bdc; stroke-opacity: .55; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.lp-future { fill: none; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 10; }
+.lp-tile { position: absolute; width: 0; height: 0; }
+.lp-tile-dot { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 2.5px solid #0a7bdc;
+  box-shadow: 0 5px 0 rgba(10,123,220,.18), 0 8px 14px rgba(0,0,0,.10); animation: lp-float 3.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+@keyframes lp-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.lp-ghost .lp-tile-dot { opacity: .28; border-style: dashed; box-shadow: none; }
+.lp-now .lp-tile-dot { left: -15px; top: -15px; width: 30px; height: 30px; background: #fff7d6; border-color: #f0a500;
+  box-shadow: 0 5px 0 rgba(240,165,0,.28), 0 0 0 5px rgba(240,165,0,.18), 0 0 18px 4px rgba(255,200,60,.65); animation: lp-glow 2.2s ease-in-out infinite; }
+@keyframes lp-glow { 0%, 100% { box-shadow: 0 5px 0 rgba(240,165,0,.28), 0 0 0 5px rgba(240,165,0,.14), 0 0 14px 2px rgba(255,200,60,.5); }
+  50% { box-shadow: 0 5px 0 rgba(240,165,0,.28), 0 0 0 7px rgba(240,165,0,.22), 0 0 22px 6px rgba(255,200,60,.8); } }
+.lp-stem { position: absolute; width: 0; border-left: 1.5px dotted rgba(10,123,220,.4); transform: translateX(-0.75px); }
+.lp-label { position: absolute; width: 84px; transform: translateX(-50%); text-align: center; font-size: 12px; line-height: 1.25; font-weight: 600; color: #333; }
+.lp-me { position: absolute; transform: translateX(-50%); padding: 0; border: 0; background: none; cursor: pointer; z-index: 3; }
+.lp-me canvas { display: block; image-rendering: pixelated; transition: filter .15s ease; }
+.lp-me:hover canvas, .lp-me:focus-visible canvas { filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 3px rgba(255,200,60,.95)) drop-shadow(0 0 7px rgba(255,200,60,.75)); }
+.lp-me:focus-visible { outline: none; }
+.lp-bubble { position: absolute; left: 50%; bottom: calc(100% + 12px); transform: translate(-30%, 4px); width: max-content; max-width: 188px; min-height: 12px;
+  padding: 8px 10px; background: #fff; color: #1a1a1a; font: 8px/1.6 'Press Start 2P', monospace; text-align: left; opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s;
+  box-shadow: 0 -3px 0 0 #1a1a1a, 0 3px 0 0 #1a1a1a, -3px 0 0 0 #1a1a1a, 3px 0 0 0 #1a1a1a; }
+.lp-bubble::after { content: ''; position: absolute; left: 26%; top: calc(100% + 3px); width: 6px; height: 6px; background: #1a1a1a;
+  box-shadow: 0 6px 0 0 #1a1a1a, 3px 3px 0 -3px #1a1a1a; clip-path: none; }
+.lp-bubble.show { opacity: 1; transform: translate(-30%, 0); }
+@media (prefers-reduced-motion: reduce) { .lp-tile-dot { animation: none !important; } }
